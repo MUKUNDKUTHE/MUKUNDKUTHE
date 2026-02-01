@@ -5,7 +5,7 @@
 
 <!-- ====================== TYPING ANIMATION ====================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=3000&color=2563EB&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(Data+Science+Honors)+Student;AI+%26+Machine+Learning+Engineer+in+Progress;RAG+%7C+LLMs+%7C+NLP+%7C+Data+Science;Building+Intelligent+AI+Systems" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=20&duration=3000&color=2563EB&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(Data+Science+Honors)+Student;AI+%26+Machine+Learning+Enthusiast;RAG+%7C+LLMs+%7C+NLP+%7C+Data+Science;Building+Intelligent+AI+Systems" />
 </p>
 
 <!-- ====================== SOCIAL LINKS ====================== -->
@@ -20,7 +20,7 @@
 ## 👨‍💻 Professional Summary
 
 B.Tech Computer Science Engineering (Data Science Honors) student with strong interest in **Artificial Intelligence, Machine Learning, NLP, Large Language Models, and Retrieval-Augmented Generation (RAG)**.  
-Experienced in building real-world AI applications including **medical chatbots, financial analytics systems, and NLP-based classification models**. Passionate about transforming data into impactful intelligent systems.
+Experienced in building real-world AI applications including **medical chatbots, financial analytics systems, and NLP-based classification models**.
 
 ---
 
@@ -70,43 +70,23 @@ Experienced in building real-world AI applications including **medical chatbots,
 - 94.7% accuracy  
 - SMOTE for class imbalance  
 
-### 🤖 RAG Powered AI Chatbot
-- Conversational document Q&A  
-- Vector search based retrieval  
-
-### 💬 Streamlit AI Chatbot
-- LLM powered chatbot interface  
-- Modular prompt pipelines  
-
----
-
-## 📚 Publications & Patent
-
-- Patent: System and Method for Generating Image Captions Using Parameter-Optimized Vision–Language Processing Architecture (2026)  
-- Springer Nature (2025): Revolutionizing Healthcare – AI in Clinical Practices  
-- AIP Proceedings (2023): Securing the Internet of Things  
-
----
-
-## 🏆 Achievements
-
-- 🥈 National Level Solo Singing Competition – IIM Indore  
-- 🥈 Singers’ Showdown – IIIT Nagpur  
-- 🥇 SSLA Pune Singing Competition  
-- 🎓 Student Research Award – SIT Nagpur  
-- 🎭 Cultural Club Co-Coordinator  
+### 🤖 RAG Powered AI Chatbot  
+### 💬 Streamlit AI Chatbot  
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MUKUNDKUTHE&show_icons=true&theme=tokyonight" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MUKUNDKUTHE&theme=tokyonight" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MUKUNDKUTHE&show_icons=true&theme=tokyonight&hide_border=false" width="420"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKUNDKUTHE&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MUKUNDKUTHE&theme=tokyonight&hide_border=false" width="420"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKUNDKUTHE&layout=compact&theme=tokyonight&hide_border=false" width="420"/>
 </p>
 
 ---
