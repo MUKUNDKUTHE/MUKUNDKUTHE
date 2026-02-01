@@ -74,15 +74,16 @@ Experienced in building real-world AI applications including **medical chatbots,
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MUKUNDKUTHE&show_icons=true&theme=default&cache_seconds=1800" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MUKUNDKUTHE&theme=github" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=MUKUNDKUTHE&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MUKUNDKUTHE&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MUKUNDKUTHE&theme=github" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKUNDKUTHE&layout=compact&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MUKUNDKUTHE&theme=github" />
 </p>
 
 ## 🤝 Connect With Me
