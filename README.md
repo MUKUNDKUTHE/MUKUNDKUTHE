@@ -82,10 +82,6 @@ Experienced in building real-world AI applications including **medical chatbots,
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MUKUNDKUTHE&theme=github" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MUKUNDKUTHE&theme=github" />
-</p>
-
 ## 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/mukundkuthe  
