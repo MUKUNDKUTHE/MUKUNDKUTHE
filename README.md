@@ -70,26 +70,20 @@ Experienced in building real-world AI applications including **medical chatbots,
 - 94.7% accuracy  
 - SMOTE for class imbalance  
 
-### 🤖 RAG Powered AI Chatbot  
-### 💬 Streamlit AI Chatbot  
-
 ---
-
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=MUKUNDKUTHE&show_icons=true&theme=tokyonight&hide_border=false" width="420"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=MUKUNDKUTHE&show_icons=true&theme=default&cache_seconds=1800" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MUKUNDKUTHE&theme=tokyonight&hide_border=false" width="420"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=MUKUNDKUTHE&theme=default" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKUNDKUTHE&layout=compact&theme=tokyonight&hide_border=false" width="420"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MUKUNDKUTHE&layout=compact&theme=default" />
 </p>
-
----
 
 ## 🤝 Connect With Me
 
